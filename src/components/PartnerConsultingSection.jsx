@@ -5,15 +5,6 @@ import './PartnerConsultingSection.css';
 const PartnerConsultingSection = () => {
     return (
         <section className="partner-consulting-wrap fade-in">
-            {/* 상단 제휴기관 로고 영역 */}
-            <div className="container partner-header">
-                <h4 className="partner-label">제휴기관</h4>
-                <img src="/assets/logo-garden.png" alt="문화예술의정원" className="partner-logo-img" />
-            </div>
-
-            {/* 민트색 구분 바 */}
-            <div className="partner-divider-bar"></div>
-
             {/* 무료 컨설팅 영역 */}
             <div className="container consulting-body">
                 <h3 className="consulting-title">
