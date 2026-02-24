@@ -209,3 +209,24 @@
         display: block;
     }
 }
+
+@media (max-width: 652px) {
+
+    .logo-text-line1,
+    .logo-text-line2 {
+        font-size: 1rem;
+    }
+
+    .logo-text-line3 {
+        font-size: 0.85rem;
+    }
+
+    .main-logo-img {
+        height: 35px;
+    }
+
+    .navbar-container {
+        padding: 0 15px;
+        /* 양옆 여백 소폭 줄임 */
+    }
+}

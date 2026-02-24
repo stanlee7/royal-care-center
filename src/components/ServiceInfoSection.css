@@ -77,3 +77,19 @@
         height: 80px;
     }
 }
+
+@media (max-width: 652px) {
+    .service-icon-grid {
+        gap: 1.5rem;
+        row-gap: 2.5rem;
+    }
+
+    .icon-circle {
+        width: 65px;
+        height: 65px;
+    }
+
+    .icon-label {
+        font-size: 0.9rem;
+    }
+}

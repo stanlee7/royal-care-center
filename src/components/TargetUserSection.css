@@ -98,3 +98,13 @@
         max-width: 100%;
     }
 }
+
+@media (max-width: 652px) {
+    .target-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .target-list {
+        font-size: 0.95rem;
+    }
+}

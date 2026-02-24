@@ -162,3 +162,26 @@
         padding: 2rem 1.5rem;
     }
 }
+
+@media (max-width: 652px) {
+    .map-placeholder {
+        height: 380px;
+    }
+
+    .sns-container {
+        gap: 1rem;
+    }
+
+    .sns-label {
+        font-size: 1.05rem;
+    }
+
+    .info-modern-list {
+        font-size: 0.9rem;
+        gap: 0.8rem;
+    }
+
+    .sns-link {
+        font-size: 0.9rem;
+    }
+}

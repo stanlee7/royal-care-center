@@ -167,3 +167,32 @@
         height: 55px;
     }
 }
+
+@media (max-width: 652px) {
+    .partner-header {
+        padding: 1.5rem 0;
+    }
+
+    .consulting-quote-card {
+        padding: 2.5rem 1.5rem;
+        border-radius: 15px;
+    }
+
+    .consulting-quote-card .quote-text {
+        font-size: 1.1rem;
+        line-height: 1.8;
+    }
+
+    .consulting-title {
+        font-size: 1.25rem;
+    }
+
+    .consulting-list li {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .partner-logo-img {
+        height: 45px;
+    }
+}

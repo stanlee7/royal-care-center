@@ -158,3 +158,31 @@
         padding: 2rem;
     }
 }
+
+@media (max-width: 652px) {
+    .process-box {
+        padding: 1.5rem;
+    }
+
+    .info-box {
+        padding: 1.5rem;
+    }
+
+    .step-circle {
+        width: 75px;
+        height: 75px;
+        border-width: 3px;
+    }
+
+    .step-icon {
+        font-size: 2rem;
+    }
+
+    .box-highlight {
+        font-size: 1.15rem;
+    }
+
+    .box-text {
+        font-size: 0.95rem;
+    }
+}

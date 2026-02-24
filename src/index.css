@@ -177,3 +177,17 @@ img {
   background-color: var(--primary-color);
   color: white;
 }
+
+@media (max-width: 652px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .container {
+    padding: 0 15px;
+  }
+}

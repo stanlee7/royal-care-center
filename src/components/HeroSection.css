@@ -123,3 +123,30 @@
         font-size: 1rem;
     }
 }
+
+@media (max-width: 652px) {
+    .hero-title {
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+
+    .hero-subtitle {
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .hero-info-box {
+        padding: 1.5rem;
+        border-radius: 12px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .hero-btn {
+        width: 100%;
+    }
+}
