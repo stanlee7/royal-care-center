@@ -1,0 +1,87 @@
+.footer {
+    width: 100%;
+}
+
+.footer-top {
+    background-color: white;
+    padding: 3rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.entity-info {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    color: var(--primary-color);
+    cursor: default;
+}
+
+.footer-logo-img {
+    height: 40px;
+    /* 로고가 명확하게 보이도록 적절한 높이 설정 */
+    width: auto;
+    object-fit: contain;
+}
+
+.footer-bottom-main {
+    padding: 4rem 0;
+    color: white;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4rem;
+    align-items: center;
+}
+
+.footer-desc-lines p {
+    font-size: 0.95rem;
+    line-height: 1.8;
+    opacity: 0.9;
+    margin-bottom: 0.2rem;
+}
+
+.footer-company-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.footer-copyright {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+.footer-action-col {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.btn-footer-action {
+    background-color: #0c908d;
+    /* 진한 틸 컬러 (버튼 구분용) */
+    color: white;
+    padding: 18px 40px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1rem;
+    border: none;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(12, 144, 141, 0.3);
+}
+
+.btn-footer-action:hover {
+    background-color: white;
+    color: #0c908d;
+    /* 진한 틸 매칭 */
+}
+
+@media (max-width: 900px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}

@@ -1,0 +1,38 @@
+.photo-slider-container {
+    width: 100%;
+    aspect-ratio: 4/3;
+    position: relative;
+    /* 부모 컨테이너(about-image-frame) 채우기 */
+    z-index: 1;
+}
+
+.hero-swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.slider-image-bg {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center 25%;
+}
+
+/* Swiper Pagination (Dots) Style Customization */
+.hero-swiper .swiper-pagination-bullet {
+    background-color: white;
+    opacity: 0.5;
+    width: 10px;
+    height: 10px;
+    margin: 0 6px !important;
+}
+
+.hero-swiper .swiper-pagination-bullet-active {
+    background-color: var(--primary-color, #14BBB5);
+    opacity: 1;
+    transform: scale(1.3);
+}
+
+.hero-swiper .swiper-pagination {
+    bottom: 30px !important;
+}

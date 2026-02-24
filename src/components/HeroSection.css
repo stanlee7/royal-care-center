@@ -1,0 +1,125 @@
+.hero-section {
+    position: relative;
+    height: 100vh;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center 25%;
+    /* PC화면에서 할아버지 얼굴이 잘 보이도록 위쪽으로 초점 조정 */
+    z-index: 1;
+}
+
+/* 약간의 어두운 오버레이만 두고, 이미지 강조 */
+.hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    width: 100%;
+    padding-top: var(--nav-height);
+    /* 네비바 아래로 오도록 */
+}
+
+/* 원본 디자인: 좌측의 반투명 민트색 박스 */
+.hero-info-box {
+    background-color: rgba(20, 187, 181, 0.85);
+    /* rgba로 투명도 부여된 민트 */
+    padding: 3rem;
+    border-radius: 20px;
+    max-width: 650px;
+    color: white;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hero-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 0.5rem;
+    word-break: keep-all;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: right;
+    margin-bottom: 2rem;
+}
+
+.hero-divider {
+    width: 40px;
+    height: 3px;
+    background-color: white;
+    margin-bottom: 1.5rem;
+}
+
+.hero-description {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 2.5rem;
+    opacity: 0.95;
+}
+
+.hero-description strong {
+    font-weight: 800;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    /* 카톡/전화 중앙정렬 유지 */
+}
+
+.hero-btn {
+    background-color: white;
+    color: var(--primary-color);
+    padding: 12px 35px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.05rem;
+    border: none;
+    width: 150px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.hero-btn:hover {
+    background-color: transparent;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero-info-box {
+        padding: 2rem;
+        max-width: 100%;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+}

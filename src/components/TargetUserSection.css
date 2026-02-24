@@ -1,0 +1,100 @@
+.bg-light-green {
+    background-color: #83A193;
+    /* 첨부 이미지의 톤다운된 민트그린 배경 */
+}
+
+.watermark-left-target {
+    position: absolute;
+    width: 600px;
+    height: auto;
+    bottom: -150px;
+    left: 5%;
+    opacity: 0.15;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.target-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    padding: 5rem 2rem;
+    z-index: 2;
+    position: relative;
+}
+
+.target-text-col {
+    flex: 1;
+    max-width: 500px;
+}
+
+.text-primary-dark {
+    color: #0d211d;
+    /* 진한 텍스트 컬러 */
+}
+
+.title-divider-dark {
+    width: 100%;
+    max-width: 200px;
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.target-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    color: white;
+    /* 어두운 색상에서 화이트 텍스트로 변경 */
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+.target-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.5;
+}
+
+.target-list span {
+    display: inline-block;
+}
+
+.target-image-col {
+    flex: 0.8;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.target-image-frame {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.target-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3/4;
+    /* 세로형 이미지 지정 */
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    .target-container {
+        flex-direction: column;
+        padding: 3rem 1rem;
+    }
+
+    .target-text-col,
+    .target-image-col {
+        width: 100%;
+        max-width: 100%;
+    }
+}

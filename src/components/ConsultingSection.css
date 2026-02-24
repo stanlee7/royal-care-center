@@ -1,0 +1,19 @@
+.bg-white {
+    background-color: #ffffff;
+}
+
+.consulting-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.consulting-banner-img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+}

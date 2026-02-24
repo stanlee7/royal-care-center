@@ -1,0 +1,164 @@
+.bg-gray-section {
+    background-color: #e5eaea;
+    /* 실제 이미지상의 살짝 쿨한 옅은 회색 */
+}
+
+.pb-0 {
+    padding-bottom: 0 !important;
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 900px;
+}
+
+.align-self-start {
+    align-self: flex-start;
+    width: 100%;
+}
+
+.text-dark {
+    color: #1a1a1a;
+    font-size: 1.5rem;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 480px;
+    /* 로고와 텍스트가 잘리지 않도록 높이 소폭 증가 */
+    background-color: white;
+    /* 약도 배경색과 자연스럽게 이어지도록 흰색 적용 */
+    margin-bottom: 2.5rem;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info-card {
+    background-color: white;
+    width: 100%;
+    padding: 2.5rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 4rem;
+}
+
+.info-modern-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+    /* 원본에 맞춰 중앙 정렬 */
+}
+
+.info-modern-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+/* SNS Bar */
+.sns-bar {
+    background-color: var(--primary-color);
+    /* 민트 */
+    padding: 2.5rem 0;
+    width: 100%;
+}
+
+.sns-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    max-width: 800px;
+}
+
+.sns-label {
+    color: white;
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+}
+
+.sns-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.sns-link {
+    background-color: transparent;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.sns-link:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+}
+
+.sns-icon-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: white;
+}
+
+.bg-yellow {
+    background-color: #FEE500;
+    color: #3A1D1D;
+}
+
+/* 카카오톡 노란색, 남색 글씨체 */
+.bg-green {
+    background-color: #03C75A;
+}
+
+/* 네이버 초록색 */
+.bg-pink {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+/* 인스타그램 그라데이션 */
+
+.sns-text {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .sns-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .info-modern-list {
+        align-items: flex-start;
+        font-size: 0.95rem;
+    }
+
+    .contact-info-card {
+        padding: 2rem 1.5rem;
+    }
+}
